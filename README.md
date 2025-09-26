@@ -45,12 +45,6 @@ Auth & Security: JWT, bcrypt, middleware protection
 
 State Management: React Context API
 
-📸 Demo Screenshots
-![Screenshot of the Demo](public/demo.png)
-![Screenshot of the Demo](public/demo1.png)
-![Screenshot of the Demo](public/demo2.png)
-![Screenshot of the Demo](public/demo3.png)
-
 🛠️ Installation & Setup
 1️⃣ Clone the repository
 git clone https://github.com/your-username/pizza-delivery-app.git
