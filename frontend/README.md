@@ -2,60 +2,6 @@
 
 A Full-Stack Pizza Ordering Web App where users can customize pizzas, add them to cart, checkout with a fake payment gateway, and track orders in real time. Admins can manage orders, inventory, and analytics.
 
-📂 Project Structure
-pizza-delivery-app/
-│
-├── frontend/                # React.js + Vite frontend
-│   ├── src/
-│   │   ├── api/             # API service calls
-│   │   ├── assets/          # Images, icons, static files
-│   │   ├── components/      # Reusable UI components
-│   │   │   ├── NavBar.jsx
-│   │   │   └── PizzaCard.jsx
-│   │   ├── context/         # Global state (Auth, Cart)
-│   │   │   └── AuthContext.jsx
-│   │   ├── pages/           # Application pages
-│   │   │   ├── AdminDashboard.jsx
-│   │   │   ├── Cart.jsx
-│   │   │   ├── Checkout.jsx
-│   │   │   ├── Customizer.jsx
-│   │   │   ├── Home.jsx
-│   │   │   ├── Login.jsx
-│   │   │   ├── Pizzas.jsx
-│   │   │   └── Register.jsx
-│   │   ├── App.jsx
-│   │   ├── App.css
-│   │   ├── index.css
-│   │   └── main.jsx
-│   ├── vite.config.js
-│   └── tailwind.config.js
-│
-├── backend/                 # Node.js + Express backend
-│   ├── config/              # DB connections
-│   │   └── db.js
-│   ├── middleware/          # Auth & admin middlewares
-│   │   ├── admin.js
-│   │   └── auth.js
-│   ├── models/              # MongoDB Models
-│   │   ├── Order.js
-│   │   ├── PizzaItem.js
-│   │   └── User.js
-│   ├── routes/              # API routes
-│   │   ├── admin.js
-│   │   ├── auth.js
-│   │   ├── orders.js
-│   │   └── pizzas.js
-│   ├── seed/                # Seeding database
-│   │   ├── createAdmin.js
-│   │   └── seed.js
-│   ├── utils/               # Helper utilities
-│   │   └── sendEmail.js
-│   ├── .env
-│   └── index.js             # Backend entry point
-│
-├── README.md
-└── package.json
-
 🛠️ Features
 👤 User Features
 
