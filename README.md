@@ -45,35 +45,3 @@ Auth & Security: JWT, bcrypt, middleware protection
 
 State Management: React Context API
 
-🛠️ Installation & Setup
-1️⃣ Clone the repository
-git clone https://github.com/your-username/pizza-delivery-app.git
-cd pizza-delivery-app
-
-2️⃣ Setup Backend
-cd backend
-npm install
-npm run dev
-
-3️⃣ Setup Frontend
-cd frontend
-npm install
-npm run dev
-
-4️⃣ Environment Variables
-
-Create a .env file in backend/ with:
-
-MONGO_URI=your_mongodb_connection_string
-JWT_SECRET=your_secret_key
-PORT=5000
-
-🔮 Future Enhancements
-
-Real payment gateway integration
-
-WebSockets for instant order updates
-
-Progressive Web App (PWA) support
-
-Analytics & business intelligence
